@@ -2,68 +2,70 @@
 
 [![PEP 8](https://github.com/johnnyllanos42/202037696_Grupo53/actions/workflows/pep8.yml/badge.svg)](https://github.com/johnnyllanos42/202037696_Grupo53/actions/workflows/pep8.yml)
 
-Repositorio central con las tareas del curso. Cada tarea se desarrolló sobre
-un escenario de aplicación (instrumentación, control térmico, sensores y
-protección eléctrica).
+Central repository for the course tasks. Each task was built around an
+application scenario (instrumentation, thermal control, sensors and
+electrical protection).
 
-## Estructura
+## Structure
 
 ```
 .
-├── main.py                     # entrypoint: ejecuta cualquier tarea
-└── tareas/
+├── main.py                 # entry point: runs any task
+└── tasks/
     ├── __init__.py
-    ├── consola.py              # salida UTF-8 en cualquier consola
-    ├── tarea1_escenario2.py    # verificación de presión del transductor
-    ├── tarea2_escenario1.py    # simulador del actuador de autoclave
-    ├── tarea3_escenario1.py    # consulta de registros del BME680
-    └── tarea4_escenario1.py    # detección de sobrecorriente en subestación
+    ├── console.py          # UTF-8 output on any console
+    ├── task1_scenario2.py  # pressure transducer check
+    ├── task2_scenario1.py  # autoclave actuator simulator
+    ├── task3_scenario1.py  # BME680 register lookup
+    └── task4_scenario1.py  # substation overcurrent detection
 ```
 
-| Tarea | Escenario | Descripción |
-|-------|-----------|-------------|
-| 1 | 2 | Compara la lectura de un transductor de presión con un umbral crítico (45 psi). |
-| 2 | 1 | Simula el lazo de control de un autoclave: planta térmica, sensor MAX31855 (con fallas OC/SCG/SCV) y actuador con parada de emergencia. Menú con 5 escenarios. |
-| 3 | 1 | Consulta interactiva del mapa de registros del sensor BME680 (I2C, 0x76), por nombre o por dirección. |
-| 4 | 1 | Busca lecturas de corriente en un historial y alerta si superan 25 A. |
+| Task | Scenario | Description |
+|------|----------|-------------|
+| 1 | 2 | Compares a pressure transducer reading against a critical threshold (45 psi). |
+| 2 | 1 | Simulates an autoclave control loop: thermal plant, MAX31855 sensor (with OC/SCG/SCV faults) and an actuator with emergency stop. Menu with 5 scenarios. |
+| 3 | 1 | Interactive lookup of the BME680 sensor register map (I2C, 0x76), by name or by address. |
+| 4 | 1 | Looks up current readings in a log and alerts when they exceed 25 A. |
 
-## Requisitos
+## Requirements
 
-- Python 3.10 o superior (probado con 3.12). No usa dependencias externas.
+- Python 3.10 or later (tested with 3.12). No external dependencies.
 
-## Uso
+## Usage
 
 ```bash
-python main.py            # menú interactivo
-python main.py 2          # ejecuta la tarea 2
-python main.py --list     # lista las tareas
+python main.py            # interactive menu
+python main.py 2          # run task 2
+python main.py --list     # list the tasks
 ```
 
-Cada tarea también se puede ejecutar como módulo o como archivo:
+Each task can also be run as a module or as a file:
 
 ```bash
-python -m tareas.tarea3_escenario1
-python tareas/tarea3_escenario1.py
+python -m tasks.task3_scenario1
+python tasks/task3_scenario1.py
 ```
 
-La salida se fuerza a UTF-8, así que los emojis y las tildes se ven bien
-en Windows, Linux y macOS, incluso con la salida redirigida a un archivo.
+Output is forced to UTF-8, so emojis and accented characters display
+correctly on Windows, Linux and macOS, even when output is redirected to a
+file.
 
-## Estilo (PEP 8)
+## Style (PEP 8)
 
-El código sigue PEP 8 y se verifica con `flake8` (configurado en
-`setup.cfg`). GitHub Actions corre la misma verificación en cada push y
-pull request a `main`:
+The code follows PEP 8 and is checked with `flake8` (configured in
+`setup.cfg`). GitHub Actions runs the same check on every push and pull
+request to `main`:
 
 ```bash
 python -m pip install flake8
 python -m flake8 .
 ```
 
-## Flujo de trabajo
+## Workflow
 
-- Cada cambio parte de un issue y se hace en su propia rama
-  (`feat/<n>-...`, `fix/<n>-...`, `docs/<n>-...`, `ci/<n>-...`).
-- Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/)
-  y referencian el issue (`Refs #n`).
-- El pull request cierra el issue (`Closes #n`) y se integra a `main`.
+- Every change starts from an issue and is made on its own branch
+  (`feat/<n>-...`, `fix/<n>-...`, `refactor/<n>-...`, `docs/<n>-...`,
+  `ci/<n>-...`).
+- Commits follow [Conventional Commits](https://www.conventionalcommits.org/)
+  and reference the issue (`Refs #n`).
+- The pull request closes the issue (`Closes #n`) and is merged into `main`.

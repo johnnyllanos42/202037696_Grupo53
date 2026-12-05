@@ -1,7 +1,9 @@
+"""Task 3, scenario 1: interactive lookup of the BME680 register map."""
+
 try:
-    from tareas.consola import configurar_salida_utf8
-except ImportError:  # ejecutado como script: python tareas/<archivo>.py
-    from consola import configurar_salida_utf8
+    from tasks.console import force_utf8_output
+except ImportError:  # run as a script: python tasks/<file>.py
+    from console import force_utf8_output
 
 PROTOCOL = "I2C"
 I2C_ADDR = 0x76
@@ -78,7 +80,8 @@ def print_register(addr, reg):
 
 
 def main():
-    configurar_salida_utf8()
+    """Run the interactive register lookup loop."""
+    force_utf8_output()
     print("BME680 register lookup")
     print("Available: " + ", ".join(
         f"0x{a:02X} ({r.get('name', '?')})" for a, r in BME680_MAP.items()))

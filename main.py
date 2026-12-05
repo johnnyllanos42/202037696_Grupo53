@@ -1,80 +1,79 @@
-"""Punto de entrada para ejecutar las tareas del curso.
+"""Entry point to run the course tasks.
 
-Uso:
-    python main.py          # muestra el menú de tareas
-    python main.py 2        # ejecuta directamente la tarea 2
-    python main.py --list   # lista las tareas disponibles
+Usage:
+    python main.py          # show the task menu
+    python main.py 2        # run task 2 directly
+    python main.py --list   # list the available tasks
 """
 
 import argparse
 import importlib
 import sys
 
-from tareas.consola import configurar_salida_utf8
+from tasks.console import force_utf8_output
 
-# número de tarea -> (módulo, descripción)
-TAREAS = {
-    1: ("tareas.tarea1_escenario2",
-        "Escenario 2: verificación de presión del transductor"),
-    2: ("tareas.tarea2_escenario1",
-        "Escenario 1: simulador del actuador de autoclave"),
-    3: ("tareas.tarea3_escenario1",
-        "Escenario 1: consulta de registros del BME680"),
-    4: ("tareas.tarea4_escenario1",
-        "Escenario 1: detección de sobrecorriente en subestación"),
+# task number -> (module, description)
+TASKS = {
+    1: ("tasks.task1_scenario2",
+        "Scenario 2: pressure transducer check"),
+    2: ("tasks.task2_scenario1",
+        "Scenario 1: autoclave actuator simulator"),
+    3: ("tasks.task3_scenario1",
+        "Scenario 1: BME680 register lookup"),
+    4: ("tasks.task4_scenario1",
+        "Scenario 1: substation overcurrent detection"),
 }
 
 
-def listar_tareas():
-    """Imprime las tareas disponibles."""
-    for numero, (_, descripcion) in TAREAS.items():
-        print(f"  {numero}. Tarea {numero} - {descripcion}")
+def list_tasks():
+    """Print the available tasks."""
+    for number, (_, description) in TASKS.items():
+        print(f"  {number}. Task {number} - {description}")
 
 
-def ejecutar_tarea(numero):
-    """Importa el módulo de la tarea y ejecuta su función main()."""
-    modulo, descripcion = TAREAS[numero]
-    print(f"\n>>> Tarea {numero} - {descripcion}\n")
-    importlib.import_module(modulo).main()
+def run_task(number):
+    """Import the task's module and run its main() function."""
+    module, description = TASKS[number]
+    print(f"\n>>> Task {number} - {description}\n")
+    importlib.import_module(module).main()
 
 
-def pedir_tarea():
-    """Muestra el menú y devuelve el número elegido, o None para salir."""
+def ask_task():
+    """Show the menu and return the chosen number, or None to exit."""
     while True:
-        print("\nTareas disponibles:")
-        listar_tareas()
-        print("  0. Salir")
+        print("\nAvailable tasks:")
+        list_tasks()
+        print("  0. Exit")
         try:
-            seleccion = input("\nElige una tarea (número): ").strip()
+            choice = input("\nChoose a task (number): ").strip()
         except (EOFError, KeyboardInterrupt):
             print()
             return None
-        if seleccion == "0":
+        if choice == "0":
             return None
-        if seleccion.isdigit() and int(seleccion) in TAREAS:
-            return int(seleccion)
-        print("Opción inválida, intenta de nuevo.")
+        if choice.isdigit() and int(choice) in TASKS:
+            return int(choice)
+        print("Invalid option, try again.")
 
 
 def main(argv=None):
-    """Ejecuta la tarea pedida por argumento o elegida en el menú."""
-    configurar_salida_utf8()
+    """Run the task given as an argument or chosen from the menu."""
+    force_utf8_output()
 
-    parser = argparse.ArgumentParser(
-        description="Ejecuta las tareas del curso.")
-    parser.add_argument("tarea", nargs="?", type=int, choices=TAREAS,
-                        help="número de la tarea a ejecutar")
+    parser = argparse.ArgumentParser(description="Run the course tasks.")
+    parser.add_argument("task", nargs="?", type=int, choices=TASKS,
+                        help="number of the task to run")
     parser.add_argument("--list", action="store_true",
-                        help="lista las tareas disponibles y termina")
+                        help="list the available tasks and exit")
     args = parser.parse_args(argv)
 
     if args.list:
-        listar_tareas()
+        list_tasks()
         return 0
 
-    numero = args.tarea if args.tarea is not None else pedir_tarea()
-    if numero is not None:
-        ejecutar_tarea(numero)
+    number = args.task if args.task is not None else ask_task()
+    if number is not None:
+        run_task(number)
     return 0
 
 

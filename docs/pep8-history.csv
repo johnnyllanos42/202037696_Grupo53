@@ -1,0 +1,184 @@
+commit,date,author,subject,file,line,col,code,message
+4b0c32a,2026-12-05,johnnyllanos42,feat(tarea1): agregar verificación de presión del transductor,tareas/tarea1_escenario2.py,3,1,E302,"expected 2 blank lines, found 1"
+4b0c32a,2026-12-05,johnnyllanos42,feat(tarea1): agregar verificación de presión del transductor,tareas/tarea1_escenario2.py,10,1,E305,"expected 2 blank lines after class or function definition, found 1"
+4b0c32a,2026-12-05,johnnyllanos42,feat(tarea1): agregar verificación de presión del transductor,tareas/tarea1_escenario2.py,14,50,W292,no newline at end of file
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea1_escenario2.py,3,1,E302,"expected 2 blank lines, found 1"
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea1_escenario2.py,10,1,E305,"expected 2 blank lines after class or function definition, found 1"
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea1_escenario2.py,14,50,W292,no newline at end of file
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,1,80,E501,line too long (81 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,29,80,E501,line too long (80 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,99,80,E501,line too long (93 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,101,80,E501,line too long (89 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,117,80,E501,line too long (92 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,118,80,E501,line too long (82 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,134,80,E501,line too long (83 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,138,80,E501,line too long (80 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,156,80,E501,line too long (80 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,169,80,E501,line too long (81 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,183,80,E501,line too long (80 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,184,80,E501,line too long (84 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,192,80,E501,line too long (89 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,193,80,E501,line too long (80 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,202,80,E501,line too long (83 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,225,80,E501,line too long (80 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,229,80,E501,line too long (91 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,233,80,E501,line too long (84 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,234,80,E501,line too long (81 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,246,80,E501,line too long (80 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,256,80,E501,line too long (92 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,265,80,E501,line too long (95 > 79 characters)
+09acf07,2026-12-05,johnnyllanos42,feat(tarea2): agregar simulador del actuador de autoclave,tareas/tarea2_escenario1.py,293,80,E501,line too long (83 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea1_escenario2.py,3,1,E302,"expected 2 blank lines, found 1"
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea1_escenario2.py,10,1,E305,"expected 2 blank lines after class or function definition, found 1"
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea1_escenario2.py,14,50,W292,no newline at end of file
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,1,80,E501,line too long (81 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,29,80,E501,line too long (80 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,99,80,E501,line too long (93 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,101,80,E501,line too long (89 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,117,80,E501,line too long (92 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,118,80,E501,line too long (82 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,134,80,E501,line too long (83 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,138,80,E501,line too long (80 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,156,80,E501,line too long (80 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,169,80,E501,line too long (81 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,183,80,E501,line too long (80 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,184,80,E501,line too long (84 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,192,80,E501,line too long (89 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,193,80,E501,line too long (80 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,202,80,E501,line too long (83 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,225,80,E501,line too long (80 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,229,80,E501,line too long (91 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,233,80,E501,line too long (84 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,234,80,E501,line too long (81 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,246,80,E501,line too long (80 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,256,80,E501,line too long (92 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,265,80,E501,line too long (95 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea2_escenario1.py,293,80,E501,line too long (83 > 79 characters)
+8e402f6,2026-12-05,johnnyllanos42,feat(tarea3): agregar consulta de registros del BME680,tareas/tarea3_escenario1.py,122,11,W292,no newline at end of file
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea1_escenario2.py,3,1,E302,"expected 2 blank lines, found 1"
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea1_escenario2.py,10,1,E305,"expected 2 blank lines after class or function definition, found 1"
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea1_escenario2.py,14,50,W292,no newline at end of file
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,1,80,E501,line too long (81 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,29,80,E501,line too long (80 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,99,80,E501,line too long (93 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,101,80,E501,line too long (89 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,117,80,E501,line too long (92 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,118,80,E501,line too long (82 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,134,80,E501,line too long (83 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,138,80,E501,line too long (80 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,156,80,E501,line too long (80 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,169,80,E501,line too long (81 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,183,80,E501,line too long (80 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,184,80,E501,line too long (84 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,192,80,E501,line too long (89 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,193,80,E501,line too long (80 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,202,80,E501,line too long (83 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,225,80,E501,line too long (80 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,229,80,E501,line too long (91 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,233,80,E501,line too long (84 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,234,80,E501,line too long (81 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,246,80,E501,line too long (80 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,256,80,E501,line too long (92 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,265,80,E501,line too long (95 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea2_escenario1.py,293,80,E501,line too long (83 > 79 characters)
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea3_escenario1.py,122,11,W292,no newline at end of file
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+684a6ee,2026-12-05,johnnyllanos42,feat(tarea4): agregar detección de sobrecorriente en subestación,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea1_escenario2.py,3,1,E302,"expected 2 blank lines, found 1"
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea1_escenario2.py,10,1,E305,"expected 2 blank lines after class or function definition, found 1"
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea1_escenario2.py,14,50,W292,no newline at end of file
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,1,80,E501,line too long (81 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,29,80,E501,line too long (80 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,99,80,E501,line too long (93 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,101,80,E501,line too long (89 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,117,80,E501,line too long (92 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,118,80,E501,line too long (82 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,134,80,E501,line too long (83 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,138,80,E501,line too long (80 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,156,80,E501,line too long (80 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,169,80,E501,line too long (81 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,183,80,E501,line too long (80 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,184,80,E501,line too long (84 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,192,80,E501,line too long (89 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,193,80,E501,line too long (80 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,202,80,E501,line too long (83 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,225,80,E501,line too long (80 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,229,80,E501,line too long (91 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,233,80,E501,line too long (84 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,234,80,E501,line too long (81 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,246,80,E501,line too long (80 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,256,80,E501,line too long (92 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,265,80,E501,line too long (95 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea2_escenario1.py,293,80,E501,line too long (83 > 79 characters)
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea3_escenario1.py,122,11,W292,no newline at end of file
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+3ddb344,2026-12-05,johnnyllanos42,Merge pull request #10 from johnnyllanos42/feat/1-integrar-tareas-atomico,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,1,80,E501,line too long (81 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,29,80,E501,line too long (80 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,99,80,E501,line too long (93 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,101,80,E501,line too long (89 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,117,80,E501,line too long (92 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,118,80,E501,line too long (82 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,134,80,E501,line too long (83 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,138,80,E501,line too long (80 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,156,80,E501,line too long (80 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,169,80,E501,line too long (81 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,183,80,E501,line too long (80 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,184,80,E501,line too long (84 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,192,80,E501,line too long (89 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,193,80,E501,line too long (80 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,202,80,E501,line too long (83 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,225,80,E501,line too long (80 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,229,80,E501,line too long (91 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,233,80,E501,line too long (84 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,234,80,E501,line too long (81 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,246,80,E501,line too long (80 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,256,80,E501,line too long (92 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,265,80,E501,line too long (95 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea2_escenario1.py,293,80,E501,line too long (83 > 79 characters)
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea3_escenario1.py,122,11,W292,no newline at end of file
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+4758fbb,2026-12-05,johnnyllanos42,style(tarea1): corregir espaciado según PEP 8,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,1,80,E501,line too long (81 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,29,80,E501,line too long (80 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,99,80,E501,line too long (93 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,101,80,E501,line too long (89 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,117,80,E501,line too long (92 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,118,80,E501,line too long (82 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,134,80,E501,line too long (83 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,138,80,E501,line too long (80 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,156,80,E501,line too long (80 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,169,80,E501,line too long (81 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,183,80,E501,line too long (80 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,184,80,E501,line too long (84 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,192,80,E501,line too long (89 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,193,80,E501,line too long (80 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,202,80,E501,line too long (83 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,225,80,E501,line too long (80 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,229,80,E501,line too long (91 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,233,80,E501,line too long (84 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,234,80,E501,line too long (81 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,246,80,E501,line too long (80 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,256,80,E501,line too long (92 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,265,80,E501,line too long (95 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea2_escenario1.py,293,80,E501,line too long (83 > 79 characters)
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea3_escenario1.py,122,11,W292,no newline at end of file
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+c187f95,2026-12-05,johnnyllanos42,Merge pull request #11 from johnnyllanos42/fix/2-pep8-tarea1,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+3d722da,2026-12-05,johnnyllanos42,style(tarea2): ajustar líneas a 79 caracteres según PEP 8,tareas/tarea3_escenario1.py,122,11,W292,no newline at end of file
+3d722da,2026-12-05,johnnyllanos42,style(tarea2): ajustar líneas a 79 caracteres según PEP 8,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+3d722da,2026-12-05,johnnyllanos42,style(tarea2): ajustar líneas a 79 caracteres según PEP 8,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+c4b4744,2026-12-05,johnnyllanos42,docs(tarea2): actualizar el comando de ejecución en el docstring,tareas/tarea3_escenario1.py,122,11,W292,no newline at end of file
+c4b4744,2026-12-05,johnnyllanos42,docs(tarea2): actualizar el comando de ejecución en el docstring,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+c4b4744,2026-12-05,johnnyllanos42,docs(tarea2): actualizar el comando de ejecución en el docstring,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+beea4e6,2026-12-05,johnnyllanos42,Merge pull request #12 from johnnyllanos42/fix/3-pep8-tarea2,tareas/tarea3_escenario1.py,122,11,W292,no newline at end of file
+beea4e6,2026-12-05,johnnyllanos42,Merge pull request #12 from johnnyllanos42/fix/3-pep8-tarea2,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+beea4e6,2026-12-05,johnnyllanos42,Merge pull request #12 from johnnyllanos42/fix/3-pep8-tarea2,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+c0ede0a,2026-12-05,johnnyllanos42,style(tarea3): agregar salto de línea al final del archivo,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+c0ede0a,2026-12-05,johnnyllanos42,style(tarea3): agregar salto de línea al final del archivo,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+07b671f,2026-12-05,johnnyllanos42,refactor(tarea3): nombrar constantes de módulo en mayúsculas,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+07b671f,2026-12-05,johnnyllanos42,refactor(tarea3): nombrar constantes de módulo en mayúsculas,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+2a40004,2026-12-05,johnnyllanos42,docs(tarea3): documentar print_register,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+2a40004,2026-12-05,johnnyllanos42,docs(tarea3): documentar print_register,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file
+5bb6ed6,2026-12-05,johnnyllanos42,Merge pull request #13 from johnnyllanos42/fix/4-pep8-tarea3,tareas/tarea4_escenario1.py,15,1,E305,"expected 2 blank lines after class or function definition, found 1"
+5bb6ed6,2026-12-05,johnnyllanos42,Merge pull request #13 from johnnyllanos42/fix/4-pep8-tarea3,tareas/tarea4_escenario1.py,16,34,W292,no newline at end of file

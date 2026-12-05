@@ -1,1 +1,1 @@
-"""Tareas del curso, cada una desarrollada sobre un escenario."""
+"""Course tasks, each one built around a scenario."""

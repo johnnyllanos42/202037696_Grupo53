@@ -10,6 +10,8 @@ import argparse
 import importlib
 import sys
 
+from tareas.consola import configurar_salida_utf8
+
 # número de tarea -> (módulo, descripción)
 TAREAS = {
     1: ("tareas.tarea1_escenario2",
@@ -56,11 +58,7 @@ def pedir_tarea():
 
 def main(argv=None):
     """Ejecuta la tarea pedida por argumento o elegida en el menú."""
-    # La consola de Windows usa cp1252 por defecto y no puede imprimir los
-    # emojis ni algunos símbolos que usan las tareas.
-    for stream in (sys.stdout, sys.stderr):
-        if hasattr(stream, "reconfigure"):
-            stream.reconfigure(encoding="utf-8")
+    configurar_salida_utf8()
 
     parser = argparse.ArgumentParser(
         description="Ejecuta las tareas del curso.")

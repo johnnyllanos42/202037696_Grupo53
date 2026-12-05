@@ -9,8 +9,14 @@ def verificar_presion(presion_psi):
         print("🟢 Estado normal: Presión dentro del rango esperado.")
 
 
-lectura_presion_actual_psi = 50
-lectura_presion_referencia_psi = 40
+def main():
+    """Verifica una lectura actual y una de referencia."""
+    lectura_presion_actual_psi = 50
+    lectura_presion_referencia_psi = 40
 
-verificar_presion(lectura_presion_actual_psi)
-verificar_presion(lectura_presion_referencia_psi)
+    verificar_presion(lectura_presion_actual_psi)
+    verificar_presion(lectura_presion_referencia_psi)
+
+
+if __name__ == "__main__":
+    main()

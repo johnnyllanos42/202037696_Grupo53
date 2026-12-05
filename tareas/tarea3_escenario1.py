@@ -1,7 +1,7 @@
 PROTOCOL = "I2C"
 I2C_ADDR = 0x76
 
-bme680_map = {
+BME680_MAP = {
     0x60: {"name": "res_heat_6", "type": "control", "access": "RW",
            "reset": 0x00, "range": (0x00, 0xFF), "profile": 6},
     0x61: {"name": "res_heat_7", "type": "control", "access": "RW",
@@ -19,8 +19,8 @@ ADDR_MIN, ADDR_MAX = 0x00, 0xFF   # 8-bit address space
 EXIT_WORDS = ("q", "quit", "exit")
 
 # Name -> address index, built once from the map.
-name_index = {reg.get("name", "").lower(): addr
-              for addr, reg in bme680_map.items()}
+NAME_INDEX = {reg.get("name", "").lower(): addr
+              for addr, reg in BME680_MAP.items()}
 
 
 def parse_address(text):
@@ -41,12 +41,12 @@ def parse_address(text):
 
 def find_register(query):
     """Look up by name first, then by hex address. Returns (addr, reg)."""
-    addr = name_index.get(query.lower())
+    addr = NAME_INDEX.get(query.lower())
     if addr is None:
         addr = parse_address(query)
     if addr is None:
         return None, None
-    return addr, bme680_map.get(addr)
+    return addr, BME680_MAP.get(addr)
 
 
 def print_register(addr, reg):
@@ -74,7 +74,7 @@ def print_register(addr, reg):
 def main():
     print("BME680 register lookup")
     print("Available: " + ", ".join(
-        f"0x{a:02X} ({r.get('name', '?')})" for a, r in bme680_map.items()))
+        f"0x{a:02X} ({r.get('name', '?')})" for a, r in BME680_MAP.items()))
     print(f"Type an address or name. 'q' to quit. "
           f"Limit: {MAX_QUERIES} queries.\n")
 
@@ -103,7 +103,7 @@ def main():
             elif addr is not None:
                 invalid = 0
                 print(f"  0x{addr:02X} is a valid address but is not "
-                      f"defined in bme680_map.")
+                      f"defined in BME680_MAP.")
             else:
                 invalid += 1
                 print(f"  '{query}' is not a register name or an address "

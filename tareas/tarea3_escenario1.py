@@ -50,6 +50,7 @@ def find_register(query):
 
 
 def print_register(addr, reg):
+    """Print a register's fields as an aligned table."""
     low, high = reg.get("range", (None, None))
     reset = reg.get("reset")
     rows = [

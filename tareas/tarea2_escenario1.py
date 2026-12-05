@@ -1,6 +1,8 @@
-"""Simulador interactivo del actuador de autoclave (planta + MAX31855 + control).
+"""Simulador interactivo del actuador de autoclave.
 
-Ejecutar directamente:  python3 simulador_autoclave.py
+Integra la planta térmica, el sensor MAX31855 y el control.
+
+Ejecutar directamente:  python -m tareas.tarea2_escenario1
 Elige un escenario por número y observa la traza de estados en consola.
 """
 
@@ -26,7 +28,8 @@ class ParametrosProceso:
 
     temp_alarma_proceso se fija con margen amplio sobre temp_esterilizacion_max
     porque, fuera de -20/+85°C ambiente, el MAX31855K tiene error de hasta
-    ±6°C (datasheet, Thermal Characteristics); un margen de 9°C es insuficiente.
+    ±6°C (datasheet, Thermal Characteristics); un margen de 9°C es
+    insuficiente.
     """
 
     temp_alarma_proceso: float = 135.0
@@ -96,9 +99,13 @@ class MAX31855:
         self._planta = planta
         self._falla_inyectada = LecturaMAX31855(temperatura=0.0)
 
-    def inyectar_falla(self, oc: bool = False, scg: bool = False, scv: bool = False) -> None:
+    def inyectar_falla(
+        self, oc: bool = False, scg: bool = False, scv: bool = False
+    ) -> None:
         """Simula una falla física del termopar (para pruebas/demostración)."""
-        self._falla_inyectada = LecturaMAX31855(temperatura=0.0, oc=oc, scg=scg, scv=scv)
+        self._falla_inyectada = LecturaMAX31855(
+            temperatura=0.0, oc=oc, scg=scg, scv=scv
+        )
 
     def leer_temperatura(self) -> LecturaMAX31855:
         """Devuelve la lectura actual, incluyendo bits de falla del sensor."""
@@ -114,8 +121,10 @@ class MAX31855:
 # BLOQUE 4 — Lógica de decisión (pura)
 # ==========================================================================
 
-def determinar_estado(lectura: LecturaMAX31855, params: ParametrosProceso) -> EstadoProceso:
-    """Determina el estado a partir de la lectura, separando sensor vs proceso."""
+def determinar_estado(
+    lectura: LecturaMAX31855, params: ParametrosProceso
+) -> EstadoProceso:
+    """Determina el estado de la lectura, separando sensor vs proceso."""
     if lectura.fault:
         return EstadoProceso.FALLA_SENSOR
     if lectura.temperatura >= params.temp_alarma_proceso:
@@ -131,11 +140,16 @@ _MENSAJES_ESTADO = {
     EstadoProceso.CALENTANDO: "Estado: Calentando autoclave",
     EstadoProceso.ESTERILIZANDO: "Estado: Fase estable de esterilización",
     EstadoProceso.ENFRIANDO: "Estado: Enfriamiento activo",
-    EstadoProceso.PARADA_EMERGENCIA: "ALERTA CRÍTICA: sobretemperatura de proceso",
+    EstadoProceso.PARADA_EMERGENCIA: (
+        "ALERTA CRÍTICA: sobretemperatura de proceso"
+    ),
     EstadoProceso.FALLA_SENSOR: "ALERTA: falla del sensor MAX31855",
 }
 
-_ESTADOS_LATCHED = (EstadoProceso.PARADA_EMERGENCIA, EstadoProceso.FALLA_SENSOR)
+_ESTADOS_LATCHED = (
+    EstadoProceso.PARADA_EMERGENCIA,
+    EstadoProceso.FALLA_SENSOR,
+)
 
 
 # ==========================================================================
@@ -153,7 +167,7 @@ class ActuadorAutoclave:
         logger: logging.Logger,
         intervalo_s: float = TCONV_S,
     ) -> None:
-        """Ensambla el actuador; intervalo_s define la base de tiempo física."""
+        """Ensambla el actuador; intervalo_s es la base de tiempo física."""
         self._sensor = sensor
         self._planta = planta
         self._params = params
@@ -166,7 +180,7 @@ class ActuadorAutoclave:
         self._latched = False
 
     def ciclo(self) -> EstadoProceso:
-        """Ejecuta un ciclo de control: lee, decide, actúa. Retorna el estado."""
+        """Ejecuta un ciclo de control (lee, decide, actúa) y da el estado."""
         lectura = self._sensor.leer_temperatura()
         estado = determinar_estado(lectura, self._params)
         self._logger.log(
@@ -179,18 +193,21 @@ class ActuadorAutoclave:
             return estado
 
         if not self._latched:
+            params = self._params
             tasa_c_min = {
-                EstadoProceso.CALENTANDO: self._params.tasa_calentamiento_c_min,
-                EstadoProceso.ESTERILIZANDO: self._params.tasa_esterilizacion_c_min,
-                EstadoProceso.ENFRIANDO: self._params.tasa_enfriamiento_c_min,
+                EstadoProceso.CALENTANDO: params.tasa_calentamiento_c_min,
+                EstadoProceso.ESTERILIZANDO: params.tasa_esterilizacion_c_min,
+                EstadoProceso.ENFRIANDO: params.tasa_enfriamiento_c_min,
             }[estado]
             delta = tasa_c_min * (self._intervalo_s / 60.0)
             self._planta.aplicar_potencia(delta)
 
         return estado
 
-    def ejecutar(self, max_ciclos: int | None = None, tiempo_real: bool = False) -> None:
-        """Corre el loop de control de forma continua (patrón de actuador real).
+    def ejecutar(
+        self, max_ciclos: int | None = None, tiempo_real: bool = False
+    ) -> None:
+        """Corre el loop de control de forma continua (actuador real).
 
         tiempo_real=True espera intervalo_s segundos reales entre ciclos
         (útil para observar en vivo); False corre tan rápido como sea posible.
@@ -199,7 +216,9 @@ class ActuadorAutoclave:
         while max_ciclos is None or ciclos < max_ciclos:
             estado = self.ciclo()
             if estado in _ESTADOS_LATCHED:
-                self._logger.warning("Sistema retenido, requiere reinicio manual.")
+                self._logger.warning(
+                    "Sistema retenido, requiere reinicio manual."
+                )
                 break
             ciclos += 1
             if tiempo_real and self._intervalo_s:
@@ -222,16 +241,22 @@ class Escenario:
 
 
 def construir_escenarios() -> list[Escenario]:
-    """Define el catálogo de escenarios disponibles para el menú interactivo."""
+    """Define el catálogo de escenarios disponibles en el menú."""
     params_normal = ParametrosProceso()
 
     # Falla de actuador: el enfriador, en vez de enfriar, agrega calor.
-    params_falla_actuador = dataclasses.replace(params_normal, tasa_enfriamiento_c_min=1.0)
+    params_falla_actuador = dataclasses.replace(
+        params_normal, tasa_enfriamiento_c_min=1.0
+    )
 
     return [
         Escenario("Arranque en frío (20°C)", 20.0, params_normal),
-        Escenario("Arranque en zona de enfriamiento (125°C)", 125.0, params_normal),
-        Escenario("Arranque en alarma de proceso (136°C)", 136.0, params_normal),
+        Escenario(
+            "Arranque en zona de enfriamiento (125°C)", 125.0, params_normal,
+        ),
+        Escenario(
+            "Arranque en alarma de proceso (136°C)", 136.0, params_normal,
+        ),
         Escenario(
             "Falla de sensor (circuito abierto) desde el inicio",
             118.0, params_normal, falla_inicial={"oc": True},
@@ -243,7 +268,9 @@ def construir_escenarios() -> list[Escenario]:
     ]
 
 
-def ejecutar_escenario(escenario: Escenario, tiempo_real: bool = False) -> None:
+def ejecutar_escenario(
+    escenario: Escenario, tiempo_real: bool = False
+) -> None:
     """Corre un escenario mostrando la traza completa de estados en consola."""
     logger = logging.getLogger(escenario.nombre)
     logger.setLevel(logging.INFO)
@@ -253,7 +280,9 @@ def ejecutar_escenario(escenario: Escenario, tiempo_real: bool = False) -> None:
     if escenario.falla_inicial:
         sensor.inyectar_falla(**escenario.falla_inicial)
 
-    actuador = ActuadorAutoclave(sensor, planta, escenario.params, logger, intervalo_s=60.0)
+    actuador = ActuadorAutoclave(
+        sensor, planta, escenario.params, logger, intervalo_s=60.0
+    )
 
     print(f"\n{'=' * 70}")
     print(f"Escenario: {escenario.nombre}")
@@ -262,7 +291,10 @@ def ejecutar_escenario(escenario: Escenario, tiempo_real: bool = False) -> None:
 
     actuador.ejecutar(max_ciclos=escenario.max_ciclos, tiempo_real=tiempo_real)
 
-    print(f"\n--- Fin del escenario. Temperatura final: {planta.temperatura_real:.2f}°C ---\n")
+    print(
+        "\n--- Fin del escenario. Temperatura final: "
+        f"{planta.temperatura_real:.2f}°C ---\n"
+    )
 
 
 # ==========================================================================
@@ -290,7 +322,8 @@ def main() -> None:
             print("Saliendo.")
             break
 
-        if not seleccion.isdigit() or not (1 <= int(seleccion) <= len(escenarios)):
+        valida = seleccion.isdigit() and 1 <= int(seleccion) <= len(escenarios)
+        if not valida:
             print("Opción inválida, intenta de nuevo.")
             continue
 

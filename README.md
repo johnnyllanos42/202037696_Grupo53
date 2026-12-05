@@ -10,7 +10,10 @@ electrical protection).
 
 ```
 .
+├── docs/                   # generated PEP 8 history log
 ├── main.py                 # entry point: runs any task
+├── tools/
+│   └── pep8_history.py     # PEP 8 log across git history
 └── tasks/
     ├── __init__.py
     ├── console.py          # UTF-8 output on any console
@@ -59,6 +62,18 @@ request to `main`:
 ```bash
 python -m pip install flake8
 python -m flake8 .
+```
+
+### PEP 8 history
+
+[`docs/pep8-history.md`](docs/pep8-history.md) logs the flake8 findings of
+every commit on `main`: totals per commit, what each commit introduced or
+fixed, and the current state. [`docs/pep8-history.csv`](docs/pep8-history.csv)
+has the same data with one row per finding. To regenerate both:
+
+```bash
+python tools/pep8_history.py            # branch main, output in docs/
+python tools/pep8_history.py dev out/   # another branch and directory
 ```
 
 ## Workflow

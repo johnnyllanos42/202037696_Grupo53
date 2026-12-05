@@ -13,5 +13,11 @@ def existe_valor_critico(valor, lecturas=lecturas_registradas):
     return existe
 
 
-for lectura in (30.2, 12.8, 99.9, 1.1):
-    existe_valor_critico(lectura)
+def main():
+    """Revisa un conjunto de lecturas de ejemplo contra el historial."""
+    for lectura in (30.2, 12.8, 99.9, 1.1):
+        existe_valor_critico(lectura)
+
+
+if __name__ == "__main__":
+    main()

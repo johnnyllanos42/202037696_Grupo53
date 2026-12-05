@@ -1,3 +1,5 @@
+"""Task 3, scenario 1: interactive lookup of the BME680 register map."""
+
 try:
     from tasks.console import force_utf8_output
 except ImportError:  # run as a script: python tasks/<file>.py
@@ -78,6 +80,7 @@ def print_register(addr, reg):
 
 
 def main():
+    """Run the interactive register lookup loop."""
     force_utf8_output()
     print("BME680 register lookup")
     print("Available: " + ", ".join(

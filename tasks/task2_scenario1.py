@@ -2,7 +2,7 @@
 
 Integra la planta térmica, el sensor MAX31855 y el control.
 
-Ejecutar directamente:  python -m tareas.tarea2_escenario1
+Ejecutar directamente:  python -m tasks.task2_scenario1
 Elige un escenario por número y observa la traza de estados en consola.
 """
 
@@ -15,8 +15,8 @@ from dataclasses import dataclass
 from enum import Enum, auto
 
 try:
-    from tareas.consola import configurar_salida_utf8
-except ImportError:  # ejecutado como script: python tareas/<archivo>.py
+    from tasks.consola import configurar_salida_utf8
+except ImportError:  # ejecutado como script: python tasks/<archivo>.py
     from consola import configurar_salida_utf8
 
 # tCONV típico del MAX31855 (datasheet, Thermal Characteristics): 70-100 ms.

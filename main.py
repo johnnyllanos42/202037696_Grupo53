@@ -10,17 +10,17 @@ import argparse
 import importlib
 import sys
 
-from tareas.consola import configurar_salida_utf8
+from tasks.consola import configurar_salida_utf8
 
 # número de tarea -> (módulo, descripción)
 TAREAS = {
-    1: ("tareas.tarea1_escenario2",
+    1: ("tasks.task1_scenario2",
         "Escenario 2: verificación de presión del transductor"),
-    2: ("tareas.tarea2_escenario1",
+    2: ("tasks.task2_scenario1",
         "Escenario 1: simulador del actuador de autoclave"),
-    3: ("tareas.tarea3_escenario1",
+    3: ("tasks.task3_scenario1",
         "Escenario 1: consulta de registros del BME680"),
-    4: ("tareas.tarea4_escenario1",
+    4: ("tasks.task4_scenario1",
         "Escenario 1: detección de sobrecorriente en subestación"),
 }
 

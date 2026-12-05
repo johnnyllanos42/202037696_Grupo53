@@ -1,6 +1,6 @@
 try:
-    from tareas.consola import configurar_salida_utf8
-except ImportError:  # ejecutado como script: python tareas/<archivo>.py
+    from tasks.consola import configurar_salida_utf8
+except ImportError:  # ejecutado como script: python tasks/<archivo>.py
     from consola import configurar_salida_utf8
 
 PROTOCOL = "I2C"

@@ -11,13 +11,13 @@ protección eléctrica).
 ```
 .
 ├── main.py                     # entrypoint: ejecuta cualquier tarea
-└── tareas/
+└── tasks/
     ├── __init__.py
     ├── consola.py              # salida UTF-8 en cualquier consola
-    ├── tarea1_escenario2.py    # verificación de presión del transductor
-    ├── tarea2_escenario1.py    # simulador del actuador de autoclave
-    ├── tarea3_escenario1.py    # consulta de registros del BME680
-    └── tarea4_escenario1.py    # detección de sobrecorriente en subestación
+    ├── task1_scenario2.py    # verificación de presión del transductor
+    ├── task2_scenario1.py    # simulador del actuador de autoclave
+    ├── task3_scenario1.py    # consulta de registros del BME680
+    └── task4_scenario1.py    # detección de sobrecorriente en subestación
 ```
 
 | Tarea | Escenario | Descripción |
@@ -42,8 +42,8 @@ python main.py --list     # lista las tareas
 Cada tarea también se puede ejecutar como módulo o como archivo:
 
 ```bash
-python -m tareas.tarea3_escenario1
-python tareas/tarea3_escenario1.py
+python -m tasks.task3_scenario1
+python tasks/task3_scenario1.py
 ```
 
 La salida se fuerza a UTF-8, así que los emojis y las tildes se ven bien

@@ -1,6 +1,6 @@
 try:
-    from tareas.consola import configurar_salida_utf8
-except ImportError:  # ejecutado como script: python tareas/<archivo>.py
+    from tasks.consola import configurar_salida_utf8
+except ImportError:  # ejecutado como script: python tasks/<archivo>.py
     from consola import configurar_salida_utf8
 
 UMBRAL_SOBRECORRIENTE_A = 25.0

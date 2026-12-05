@@ -1,7 +1,7 @@
 try:
-    from tasks.consola import configurar_salida_utf8
-except ImportError:  # ejecutado como script: python tasks/<archivo>.py
-    from consola import configurar_salida_utf8
+    from tasks.console import force_utf8_output
+except ImportError:  # run as a script: python tasks/<file>.py
+    from console import force_utf8_output
 
 PRESION_CRITICA_PSI = 45.0
 
@@ -16,7 +16,7 @@ def verificar_presion(presion_psi):
 
 def main():
     """Verifica una lectura actual y una de referencia."""
-    configurar_salida_utf8()
+    force_utf8_output()
     lectura_presion_actual_psi = 50
     lectura_presion_referencia_psi = 40
 

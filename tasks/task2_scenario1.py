@@ -15,9 +15,9 @@ from dataclasses import dataclass
 from enum import Enum, auto
 
 try:
-    from tasks.consola import configurar_salida_utf8
-except ImportError:  # ejecutado como script: python tasks/<archivo>.py
-    from consola import configurar_salida_utf8
+    from tasks.console import force_utf8_output
+except ImportError:  # run as a script: python tasks/<file>.py
+    from console import force_utf8_output
 
 # tCONV típico del MAX31855 (datasheet, Thermal Characteristics): 70-100 ms.
 TCONV_S = 0.1
@@ -316,7 +316,7 @@ def mostrar_menu(escenarios: list[Escenario]) -> None:
 
 def main() -> None:
     """Punto de entrada: menú interactivo por consola."""
-    configurar_salida_utf8()
+    force_utf8_output()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     escenarios = construir_escenarios()
 

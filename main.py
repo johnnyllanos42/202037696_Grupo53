@@ -10,7 +10,7 @@ import argparse
 import importlib
 import sys
 
-from tasks.consola import configurar_salida_utf8
+from tasks.console import force_utf8_output
 
 # número de tarea -> (módulo, descripción)
 TAREAS = {
@@ -58,7 +58,7 @@ def pedir_tarea():
 
 def main(argv=None):
     """Ejecuta la tarea pedida por argumento o elegida en el menú."""
-    configurar_salida_utf8()
+    force_utf8_output()
 
     parser = argparse.ArgumentParser(
         description="Ejecuta las tareas del curso.")

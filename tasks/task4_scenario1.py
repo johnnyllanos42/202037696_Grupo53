@@ -1,7 +1,7 @@
 try:
-    from tasks.consola import configurar_salida_utf8
-except ImportError:  # ejecutado como script: python tasks/<archivo>.py
-    from consola import configurar_salida_utf8
+    from tasks.console import force_utf8_output
+except ImportError:  # run as a script: python tasks/<file>.py
+    from console import force_utf8_output
 
 UMBRAL_SOBRECORRIENTE_A = 25.0
 
@@ -20,7 +20,7 @@ def existe_valor_critico(valor, lecturas=lecturas_registradas):
 
 def main():
     """Revisa un conjunto de lecturas de ejemplo contra el historial."""
-    configurar_salida_utf8()
+    force_utf8_output()
     for lectura in (30.2, 12.8, 99.9, 1.1):
         existe_valor_critico(lectura)
 

@@ -1,28 +1,30 @@
+"""Task 4, scenario 1: overcurrent detection in a substation current log."""
+
 try:
     from tasks.console import force_utf8_output
 except ImportError:  # run as a script: python tasks/<file>.py
     from console import force_utf8_output
 
-UMBRAL_SOBRECORRIENTE_A = 25.0
+OVERCURRENT_THRESHOLD_A = 25.0
 
-historial_corriente = [1.5, 2.0, 12.8, 4.5, 30.2, 1.1] * 5000
-lecturas_registradas = frozenset(historial_corriente)
+current_history = [1.5, 2.0, 12.8, 4.5, 30.2, 1.1] * 5000
+recorded_readings = frozenset(current_history)
 
 
-def existe_valor_critico(valor, lecturas=lecturas_registradas):
-    """Indica si `valor` está en el historial y avisa si es sobrecorriente."""
-    existe = valor in lecturas
-    if existe and valor > UMBRAL_SOBRECORRIENTE_A:
-        print("ALERTA DE SOBRECORRIENTE en la subestación: "
-              "el valor supera los límites.")
-    return existe
+def critical_value_exists(value, readings=recorded_readings):
+    """Tell whether `value` is in the log and warn if it is overcurrent."""
+    exists = value in readings
+    if exists and value > OVERCURRENT_THRESHOLD_A:
+        print("OVERCURRENT ALERT in the substation: "
+              "the value exceeds the limits.")
+    return exists
 
 
 def main():
-    """Revisa un conjunto de lecturas de ejemplo contra el historial."""
+    """Check a set of sample readings against the log."""
     force_utf8_output()
-    for lectura in (30.2, 12.8, 99.9, 1.1):
-        existe_valor_critico(lectura)
+    for reading in (30.2, 12.8, 99.9, 1.1):
+        critical_value_exists(reading)
 
 
 if __name__ == "__main__":

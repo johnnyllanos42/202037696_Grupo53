@@ -1,3 +1,8 @@
+try:
+    from tareas.consola import configurar_salida_utf8
+except ImportError:  # ejecutado como script: python tareas/<archivo>.py
+    from consola import configurar_salida_utf8
+
 UMBRAL_SOBRECORRIENTE_A = 25.0
 
 historial_corriente = [1.5, 2.0, 12.8, 4.5, 30.2, 1.1] * 5000
@@ -15,6 +20,7 @@ def existe_valor_critico(valor, lecturas=lecturas_registradas):
 
 def main():
     """Revisa un conjunto de lecturas de ejemplo contra el historial."""
+    configurar_salida_utf8()
     for lectura in (30.2, 12.8, 99.9, 1.1):
         existe_valor_critico(lectura)
 

@@ -2,7 +2,7 @@
 
 Integra la planta térmica, el sensor MAX31855 y el control.
 
-Ejecutar directamente:  python3 simulador_autoclave.py
+Ejecutar directamente:  python -m tareas.tarea2_escenario1
 Elige un escenario por número y observa la traza de estados en consola.
 """
 

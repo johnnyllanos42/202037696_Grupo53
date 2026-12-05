@@ -1,5 +1,7 @@
 # 202037696_Grupo53
 
+[![PEP 8](https://github.com/johnnyllanos42/202037696_Grupo53/actions/workflows/pep8.yml/badge.svg)](https://github.com/johnnyllanos42/202037696_Grupo53/actions/workflows/pep8.yml)
+
 Repositorio central con las tareas del curso. Cada tarea se desarrolló sobre
 un escenario de aplicación (instrumentación, control térmico, sensores y
 protección eléctrica).
@@ -44,7 +46,9 @@ python -m tareas.tarea3_escenario1
 
 ## Estilo (PEP 8)
 
-El código sigue PEP 8 y se verifica con `flake8`:
+El código sigue PEP 8 y se verifica con `flake8` (configurado en
+`setup.cfg`). GitHub Actions corre la misma verificación en cada push y
+pull request a `main`:
 
 ```bash
 python -m pip install flake8

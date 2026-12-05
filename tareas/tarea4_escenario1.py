@@ -12,5 +12,6 @@ def existe_valor_critico(valor, lecturas=lecturas_registradas):
               "el valor supera los límites.")
     return existe
 
+
 for lectura in (30.2, 12.8, 99.9, 1.1):
     existe_valor_critico(lectura)

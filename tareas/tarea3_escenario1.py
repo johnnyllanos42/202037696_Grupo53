@@ -1,3 +1,8 @@
+try:
+    from tareas.consola import configurar_salida_utf8
+except ImportError:  # ejecutado como script: python tareas/<archivo>.py
+    from consola import configurar_salida_utf8
+
 PROTOCOL = "I2C"
 I2C_ADDR = 0x76
 
@@ -73,6 +78,7 @@ def print_register(addr, reg):
 
 
 def main():
+    configurar_salida_utf8()
     print("BME680 register lookup")
     print("Available: " + ", ".join(
         f"0x{a:02X} ({r.get('name', '?')})" for a, r in BME680_MAP.items()))
